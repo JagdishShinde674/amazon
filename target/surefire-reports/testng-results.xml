@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-20T19:11:40 IST" name="Suite" finished-at="2025-09-20T19:11:55 IST" duration-ms="15025">
+    <groups>
+    </groups>
+    <test started-at="2025-09-20T19:11:40 IST" name="Test Android" finished-at="2025-09-20T19:11:55 IST" duration-ms="15025">
+      <class name="testclasses.IphoneTest">
+        <test-method is-config="true" signature="initBrowser()[pri:0, instance:testclasses.IphoneTest@693fe6c9]" started-at="2025-09-20T19:11:37 IST" name="initBrowser" finished-at="2025-09-20T19:11:40 IST" duration-ms="2984" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initBrowser -->
+        <test-method is-config="true" signature="ObjectCreation()[pri:0, instance:testclasses.IphoneTest@693fe6c9]" started-at="2025-09-20T19:11:40 IST" name="ObjectCreation" finished-at="2025-09-20T19:11:40 IST" duration-ms="131" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ObjectCreation -->
+        <test-method signature="getUrlsTest()[pri:0, instance:testclasses.IphoneTest@693fe6c9]" started-at="2025-09-20T19:11:40 IST" name="getUrlsTest" finished-at="2025-09-20T19:11:55 IST" duration-ms="14859" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getUrlsTest -->
+        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:testclasses.IphoneTest@693fe6c9]" started-at="2025-09-20T19:11:55 IST" name="quitBrowser" finished-at="2025-09-20T19:11:55 IST" duration-ms="254" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitBrowser -->
+      </class> <!-- testclasses.IphoneTest -->
+    </test> <!-- Test Android -->
+  </suite> <!-- Suite -->
+</testng-results>
