@@ -28,8 +28,6 @@ import org.testng.annotations.BeforeClass;
 import org.testng.annotations.BeforeSuite;
 
 import utility.AbstractPage;
-import utility.GmailOAuthMailer;
-import utility.SentMail;
 import utility.dbConnection;
 //import Utility.ReadMail;
 import io.github.bonigarcia.wdm.WebDriverManager;
